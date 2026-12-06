@@ -1,0 +1,98 @@
+/* Common style for all pages */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fffaf0;
+  color: #333;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #d62828;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav h2 { color: white; margin: 0; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+nav a:hover { text-decoration: underline; }
+
+/* Home page banner */
+.banner {
+  background-color: #f77f00;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+.banner h1 { font-size: 40px; margin: 0 0 10px; }
+.banner p { font-size: 18px; }
+
+.btn {
+  display: inline-block;
+  background-color: #d62828;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background-color: #a31d1d; }
+
+/* Sections and cards */
+.section { padding: 30px; text-align: center; }
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.card {
+  background-color: white;
+  width: 220px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.card .emoji { font-size: 50px; }
+.card h3 { margin: 10px 0 5px; }
+.price { color: #d62828; font-weight: bold; }
+
+/* Forms (login, register, contact) */
+.form-box {
+  width: 320px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.form-box h2 { text-align: center; margin-top: 0; }
+.form-box label { display: block; margin-top: 12px; }
+.form-box input, .form-box textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+.form-box .btn { width: 100%; margin-top: 18px; }
+.form-box p { text-align: center; }
+.error { color: red; font-size: 14px; text-align: center; }
+.success { color: green; font-size: 14px; text-align: center; }
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  margin-top: 30px;
+}
