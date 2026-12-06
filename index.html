@@ -1,139 +1,166 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Foodie Express | Fresh Food, Fast Delivery</title>
+    <title>Foodie Express | Order Something Good</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="navbar">
-        <a href="index.html" class="logo">foodie<span>.</span></a>
+<header class="navbar">
+    <a href="index.html" class="logo">foodie<span>.</span></a>
 
-        <nav>
-            <a href="index.html" class="active">Home</a>
-            <a href="menu.html">Menu</a>
-            <a href="Contact.html">Contact</a>
-            <a href="login.html">Login</a>
-        </nav>
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="Contact.html">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
 
-        <a href="register.html" class="nav-btn">Join Us</a>
-    </header>
+    <a href="register.html" class="nav-btn">Get Started ↗</a>
+</header>
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <span class="eyebrow">GOOD FOOD, GOOD MOOD</span>
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">FRESHLY MADE. QUICKLY DELIVERED.</span>
 
-                <h1>Your favourite food,<br>
-                    <span>just a few clicks away.</span>
-                </h1>
+            <h1>Good food.<br>
+                <span>Great mood.</span>
+            </h1>
 
-                <p>
-                    From everyday cravings to weekend treats,
-                    get delicious food delivered straight to your door.
-                </p>
+            <p>
+                Craving something delicious? Discover your favourites
+                and get them delivered straight to your doorstep.
+            </p>
 
-                <div class="hero-actions">
-                    <a href="menu.html" class="primary-btn">Explore Menu →</a>
-                    <span class="delivery-note">Freshly prepared. Quickly delivered.</span>
-                </div>
+            <div class="hero-actions">
+                <a href="menu.html" class="primary-btn">Explore Menu ↗</a>
+                <span class="small-note">Made fresh, just for you.</span>
             </div>
 
-            <div class="hero-art">
-                <div class="food-circle">
-                    <span>🍕</span>
-                </div>
-                <div class="floating-note">
-                    <strong>Made with care</strong>
-                    <small>Fresh food, every day</small>
-                </div>
+            <div class="hero-stats">
+                <div><strong>Fresh</strong><small>Every order</small></div>
+                <div><strong>Fast</strong><small>At your doorstep</small></div>
+                <div><strong>Tasty</strong><small>Every single bite</small></div>
             </div>
-        </section>
+        </div>
 
-        <section class="section">
-            <div class="section-heading">
-                <div>
-                    <span class="eyebrow">FROM OUR KITCHEN</span>
-                    <h2>Popular right now</h2>
-                </div>
-                <a href="menu.html" class="view-all">View full menu →</a>
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1000&auto=format&fit=crop&q=85"
+                alt="Freshly baked cheese pizza">
+            <div class="image-label">
+                <span>OUR FAVOURITE</span>
+                <strong>Made to satisfy.</strong>
             </div>
+        </div>
+    </section>
 
-            <div class="cards">
+    <section class="menu-section">
+        <div class="section-heading">
+            <div>
+                <span class="tag">THE CROWD FAVOURITES</span>
+                <h2>Popular dishes<span>.</span></h2>
+            </div>
+            <a href="menu.html" class="view-all">Explore everything ↗</a>
+        </div>
 
-                <article class="card">
-                    <div class="food-image pizza">🍕</div>
-                    <div class="card-info">
-                        <span class="food-category">ITALIAN FAVOURITE</span>
-                        <h3>Cheese Pizza</h3>
-                        <div class="card-bottom">
-                            <span class="price">₹199</span>
-                            <a href="menu.html" class="order-btn">Order +</a>
-                        </div>
+        <div class="food-grid">
+
+            <article class="food-card">
+                <div class="food-photo">
+                    <img
+                        src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700&auto=format&fit=crop&q=85"
+                        alt="Cheese pizza">
+                    <span class="food-badge">BESTSELLER</span>
+                </div>
+                <div class="food-info">
+                    <span class="category">ITALIAN</span>
+                    <h3>Cheese Pizza</h3>
+                    <div class="food-bottom">
+                        <strong>₹199</strong>
+                        <a href="menu.html">Order +</a>
                     </div>
-                </article>
+                </div>
+            </article>
 
-                <article class="card">
-                    <div class="food-image burger">🍔</div>
-                    <div class="card-info">
-                        <span class="food-category">QUICK BITES</span>
-                        <h3>Veg Burger</h3>
-                        <div class="card-bottom">
-                            <span class="price">₹99</span>
-                            <a href="menu.html" class="order-btn">Order +</a>
-                        </div>
+            <article class="food-card">
+                <div class="food-photo">
+                    <img
+                        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&auto=format&fit=crop&q=85"
+                        alt="Fresh cheeseburger">
+                    <span class="food-badge">POPULAR</span>
+                </div>
+                <div class="food-info">
+                    <span class="category">QUICK BITES</span>
+                    <h3>Veg Burger</h3>
+                    <div class="food-bottom">
+                        <strong>₹99</strong>
+                        <a href="menu.html">Order +</a>
                     </div>
-                </article>
+                </div>
+            </article>
 
-                <article class="card">
-                    <div class="food-image noodles">🍜</div>
-                    <div class="card-info">
-                        <span class="food-category">ASIAN SPECIAL</span>
-                        <h3>Hakka Noodles</h3>
-                        <div class="card-bottom">
-                            <span class="price">₹149</span>
-                            <a href="menu.html" class="order-btn">Order +</a>
-                        </div>
+            <article class="food-card">
+                <div class="food-photo">
+                    <img
+                        src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=700&auto=format&fit=crop&q=85"
+                        alt="Asian noodles">
+                    <span class="food-badge">CHEF'S PICK</span>
+                </div>
+                <div class="food-info">
+                    <span class="category">ASIAN</span>
+                    <h3>Hakka Noodles</h3>
+                    <div class="food-bottom">
+                        <strong>₹149</strong>
+                        <a href="menu.html">Order +</a>
                     </div>
-                </article>
+                </div>
+            </article>
 
+        </div>
+    </section>
+
+    <section class="promo">
+        <div>
+            <span class="tag">YOUR NEXT FAVOURITE MEAL</span>
+            <h2>Hungry? Let's fix that.</h2>
+            <p>Good food is just one click away.</p>
+        </div>
+        <a href="menu.html" class="promo-btn">Order Now ↗</a>
+    </section>
+
+    <section class="how-section">
+        <span class="tag">NO COMPLICATIONS</span>
+        <h2>Three steps. One happy meal.</h2>
+
+        <div class="steps">
+            <div class="step">
+                <span>01</span>
+                <h3>Create an account</h3>
+                <p>Join Foodie Express in a few simple steps.</p>
             </div>
-        </section>
-
-        <section class="how-section">
-            <span class="eyebrow">SIMPLE & CONVENIENT</span>
-            <h2>Good food in three easy steps.</h2>
-
-            <div class="steps">
-                <div class="step">
-                    <span>01</span>
-                    <h3>Create an account</h3>
-                    <p>Sign up and get ready to explore.</p>
-                </div>
-
-                <div class="step">
-                    <span>02</span>
-                    <h3>Choose your food</h3>
-                    <p>Find something you'll love.</p>
-                </div>
-
-                <div class="step">
-                    <span>03</span>
-                    <h3>Enjoy your meal</h3>
-                    <p>Get your order delivered to your door.</p>
-                </div>
+            <div class="step">
+                <span>02</span>
+                <h3>Pick your favourites</h3>
+                <p>Explore the menu and choose what you love.</p>
             </div>
-        </section>
-    </main>
+            <div class="step">
+                <span>03</span>
+                <h3>Enjoy your food</h3>
+                <p>Sit back and enjoy your delicious meal.</p>
+            </div>
+        </div>
+    </section>
+</main>
 
-    <footer>
-        <a href="index.html" class="logo">foodie<span>.</span></a>
-        <p>Good food makes every day better.</p>
-        <small>© 2026 Foodie Express · College Project</small>
-    </footer>
+<footer>
+    <a href="index.html" class="logo">foodie<span>.</span></a>
+    <p>Made for food lovers. Delivered with love.</p>
+    <small>© 2026 Foodie Express · College Project</small>
+</footer>
 
 </body>
 </html>
