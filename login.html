@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Foodie Express - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h2>Foodie Express</h2>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </div>
+  </nav>
+
+  <div class="form-box">
+    <h2>Login</h2>
+    <form onsubmit="return checkLogin()">
+      <label>Email</label>
+      <input type="text" id="lemail">
+
+      <label>Password</label>
+      <input type="password" id="lpassword">
+
+      <p id="lerror" class="error"></p>
+      <button type="submit" class="btn">Login</button>
+    </form>
+    <p>New user? <a href="register.html">Register here</a></p>
+  </div>
+
+  <footer>&copy; 2026 Foodie Express - College Project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
