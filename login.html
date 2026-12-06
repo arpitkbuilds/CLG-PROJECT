@@ -1,37 +1,63 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Foodie Express - Login</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Express - Login</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <h2>Foodie Express</h2>
-    <div>
-      <a href="index.html">Home</a>
-      <a href="menu.html">Menu</a>
-      <a href="contact.html">Contact</a>
-      <a href="login.html">Login</a>
-      <a href="register.html">Register</a>
-    </div>
-  </nav>
 
-  <div class="form-box">
-    <h2>Login</h2>
+<header class="navbar">
+    <a href="index.html" class="logo">foodie<span>.</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <a href="register.html" class="nav-btn">Register</a>
+</header>
+
+<div class="form-box">
+
+    <h2>Welcome Back!</h2>
+    <p style="text-align:center; color:#666;">
+        Login to your Foodie Express account.
+    </p>
+
     <form onsubmit="return checkLogin()">
-      <label>Email</label>
-      <input type="text" id="lemail">
 
-      <label>Password</label>
-      <input type="password" id="lpassword">
+        <label>Email Address</label>
+        <input type="email" id="lemail"
+               placeholder="Enter your email" required>
 
-      <p id="lerror" class="error"></p>
-      <button type="submit" class="btn">Login</button>
+        <label>Password</label>
+        <input type="password" id="lpassword"
+               placeholder="Enter your password" required>
+
+        <p id="lerror" class="error"></p>
+
+        <button type="submit" class="btn">Login</button>
+
     </form>
-    <p>New user? <a href="register.html">Register here</a></p>
-  </div>
 
-  <footer>&copy; 2026 Foodie Express - College Project</footer>
-  <script src="script.js"></script>
+    <p>
+        New to Foodie Express?
+        <a href="register.html">Create an account</a>
+    </p>
+
+</div>
+
+<footer>
+    <p>Foodie Express - Made for food lovers.</p>
+    <small>© 2026 Foodie Express | College Project</small>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
