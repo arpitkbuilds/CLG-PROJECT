@@ -1,41 +1,68 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Foodie Express - Contact</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Express - Contact</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <h2>Foodie Express</h2>
-    <div>
-      <a href="index.html">Home</a>
-      <a href="menu.html">Menu</a>
-      <a href="contact.html">Contact</a>
-      <a href="login.html">Login</a>
-      <a href="register.html">Register</a>
-    </div>
-  </nav>
 
-  <div class="form-box">
+<header class="navbar">
+    <a href="index.html" class="logo">foodie<span>.</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+    </nav>
+
+    <a href="register.html" class="nav-btn">Register</a>
+</header>
+
+<div class="form-box">
+
     <h2>Contact Us</h2>
-    <form onsubmit="return checkContact()">
-      <label>Name</label>
-      <input type="text" id="cname">
 
-      <label>Email</label>
-      <input type="text" id="cemail">
+    <p style="text-align:center; color:#666;">
+        Have a question or suggestion? We'd love to hear from you.
+    </p>
 
-      <label>Message</label>
-      <textarea id="cmsg" rows="4"></textarea>
+    <form onsubmit="return sendMessage()">
 
-      <p id="cerror" class="error"></p>
-      <p id="csuccess" class="success"></p>
-      <button type="submit" class="btn">Send Message</button>
+        <label>Full Name</label>
+        <input type="text" id="contactName"
+               placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" id="contactEmail"
+               placeholder="Enter your email" required>
+
+        <label>Subject</label>
+        <input type="text" id="subject"
+               placeholder="Enter subject" required>
+
+        <label>Your Message</label>
+        <textarea id="message"
+                  placeholder="Write your message here"
+                  required></textarea>
+
+        <p id="contactError" class="error"></p>
+
+        <button type="submit" class="btn">Send Message</button>
+
     </form>
-    <p>Phone: 98765 43210<br>Email: help@foodieexpress.com</p>
-  </div>
 
-  <footer>&copy; 2026 Foodie Express - College Project</footer>
-  <script src="script.js"></script>
+</div>
+
+<footer>
+    <p>Foodie Express - Made for food lovers.</p>
+    <small>© 2026 Foodie Express | College Project</small>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
